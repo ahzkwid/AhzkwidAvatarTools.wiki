@@ -21,6 +21,10 @@ https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/387266b1-7db1-4836
 https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/056eb364-41d6-4607-bbdb-b2d0b20706fd
 
 
+# PositionAutoSetter
+
+
+https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/51d967f6-b331-4c98-86cc-62d9eaf40197
 
 
 # InsertMaterialTool
