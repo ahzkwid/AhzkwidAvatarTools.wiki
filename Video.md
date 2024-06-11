@@ -10,6 +10,17 @@ https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/38dcc3ab-f5a2-4881
 # BlendshapeAutoSetter
 https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/55fad1be-e2c8-437c-91b1-937b6ee06694
 
+# BlendshapeAutoSetter & ObjectAutoSetter
+
+https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/aa980ccf-51d4-4754-99d6-aae1ff607af1
+
+
+https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/387266b1-7db1-4836-a800-fad0cb33c0d4
+
+
+https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/056eb364-41d6-4607-bbdb-b2d0b20706fd
+
+
 
 
 # InsertMaterialTool
