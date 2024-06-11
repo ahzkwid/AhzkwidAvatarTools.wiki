@@ -36,3 +36,7 @@ https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/3457cf38-75ff-4164
 # InsertMaterialTool
 https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/aaa3062b-43fd-4968-9ab9-dddb1bb6a6e5
 
+# BoundsRepairTool
+
+https://github.com/ahzkwid/AhzkwidAvatarTools/assets/64906101/0db76c25-d4c0-48e7-8ac5-36b24f833570
+
