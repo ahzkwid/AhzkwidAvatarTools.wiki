@@ -7,6 +7,4 @@
 
 <br>
 <br>
-
-- JP: https://github.com/ahzkwid/AhzkwidAvatarTools/wiki/日本語
-- KR: https://github.com/ahzkwid/AhzkwidAvatarTools/wiki/한국어
+https://github.com/ahzkwid/AhzkwidAvatarTools/wiki/日本語
